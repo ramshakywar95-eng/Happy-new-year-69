@@ -1,39 +1,52 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Happy New Year Love</title>
+  <title>Happy New Year My Love</title>
 
   <!-- Minecraft Font -->
   <link href="https://fonts.cdnfonts.com/css/minecraft-4" rel="stylesheet">
 
   <style>
-    body {
+    * {
       margin: 0;
-      background: linear-gradient(#ffb3c6, #ffd6e0);
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      background: url("minecraft.jpg") no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       text-align: center;
       font-family: 'Minecraft', sans-serif;
-      color: #2b2b2b;
     }
 
-    h1 {
-      font-size: 48px;
-      margin-top: 30px;
-    }
-
-    img {
-      width: 90%;
-      max-width: 500px;
+    .text-box {
+      background: rgba(0, 0, 0, 0.45);
+      padding: 25px 35px;
       border-radius: 12px;
-      margin-top: 20px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      color: white;
+    }
+
+    .text-box h1 {
+      font-size: 42px;
+      line-height: 1.3;
+      text-shadow: 3px 3px 6px black;
     }
   </style>
 </head>
 
 <body>
-  <h1>Happy New Year Love ❤️</h1>
-
-  <!-- Image name must match exactly -->
-  <img src="minecraft.jpg">
+  <div class="text-box">
+    <h1>
+      Happy<br>
+      New<br>
+      Year<br>
+      My Love ❤️
+    </h1>
+  </div>
 </body>
 </html>
+``
